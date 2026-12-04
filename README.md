@@ -8,6 +8,12 @@ Custom nodes for ComfyUI.
   Stored in `./user/ab-nodes/clip_vision_encode`. This can help prevent the clip vision model being loaded
   into VRAM when encoding the same images multiple times.
 
+## Timed execution
+Log how long all node takes to execute, e.g. `UNETLoader#134 executed in: 0.22s`.
+This can be useful for finding whats slowing down a workflow.
+
+Disabled by default; enable with `AB_NODES_TIMED_EXECUTE=1`.
+
 ## Install
 Clone into custom_nodes dir:
 ```sh
