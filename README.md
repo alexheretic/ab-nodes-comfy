@@ -9,7 +9,9 @@ Custom nodes for ComfyUI.
   into VRAM when encoding the same images multiple times.
 
 ## Timed execution
-Optionally logs how long each node takes to execute, e.g. `UNETLoader#134 executed in: 0.22s`.
+Log how long all node takes to execute, e.g. `UNETLoader#134 executed in: 0.22s`.
+This can be useful for finding whats slowing down a workflow.
+
 Disabled by default; enable with `AB_NODES_TIMED_EXECUTE=1`.
 
 ## Install
